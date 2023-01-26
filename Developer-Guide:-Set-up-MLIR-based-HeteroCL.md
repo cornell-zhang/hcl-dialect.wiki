@@ -31,7 +31,7 @@ Create an environment, feel free to change the name. Python version >= 3.8 is re
 conda create -n mlir python=3.8
 ```
 
-Optionally, you can set up activate.d and deactivate.d script to set certain env vars when you do `conda activate your_env`. If you don't worry about managing shared env vars, you can just set env vars to your `~/.bashrc`.
+Optionally, you can set up activate.d and deactivate.d script to set certain env vars when you do `conda activate your_env`. Check out this stackoverflow answer to see how: https://stackoverflow.com/questions/31598963/how-to-set-specific-environment-variables-when-activating-conda-environment. If you don't worry about managing shared env vars, you can just set env vars to your `~/.bashrc`.
 
 ### Make tools and gcc
 
