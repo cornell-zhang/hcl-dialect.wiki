@@ -67,6 +67,7 @@ export LLVM_HOME=/work/shared/common/llvm-project-hcl
 export PREFIX=$LLVM_HOME
 export LLVM_BUILD_DIR=$LLVM_HOME/build
 export LLVM_SYMBOLIZER_PATH=$LLVM_HOME/build/bin/llvm-symbolizer
+export PATH=$LLVM_BUILD_DIR/bin:$PATH
 # LLVM Python Bindings
 export PYTHONPATH=$LLVM_HOME/build/tools/mlir/python_packages/mlir_core:$PYTHONPATH
 ```
