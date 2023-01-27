@@ -100,7 +100,7 @@ Do not build the dialect in your home directory. The home directory has limited 
 
 In your shared directory:
 ```
-git clone --recursive https://github.com/cornell-zhang/hcl-dialect-prototype.git
+git clone https://github.com/cornell-zhang/hcl-dialect-prototype.git
 cd hcl-dialect-prototype
 mkdir build && cd build
 cmake -G "Unix Makefiles" .. \
