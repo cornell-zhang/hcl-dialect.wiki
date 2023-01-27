@@ -26,6 +26,8 @@ Lastly, do `ssh-copy-id zhang-21` and `ssh-copy-id zhang-x1` and type your passw
 
 It is recommended to use Python virtual environment. If you haven't done so, install conda: https://docs.anaconda.com/anaconda/install/linux/
 
+Note that this step happens on the server.
+
 Create an environment, feel free to change the name. Python version >= 3.8 is recommended.
 ```
 conda create -n mlir python=3.8
