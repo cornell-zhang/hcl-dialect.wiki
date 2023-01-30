@@ -175,7 +175,7 @@ python -m pytest tests -v
 
 ### CLIB error
 
-If you see errors like this during IR system's compilation, switch to zhang-21. This is caused by mismatched library versions.
+If you see errors like this during IR system's compilation, switch to zhang-21. This is caused by mismatching library versions.
 ```
 /work/shared/common/llvm-project-hcl/build/bin/mlir-tblgen: /lib64/libstdc++.so.6: version `GLIBCXX_3.4.20' not found (required by /work/shared/common/llvm-project-hcl/build/bin/mlir-tblgen)
 /work/shared/common/llvm-project-hcl/build/bin/mlir-tblgen: /lib64/libstdc++.so.6: version `CXXABI_1.3.9' not found (required by /work/shared/common/llvm-project-hcl/build/bin/mlir-tblgen)
