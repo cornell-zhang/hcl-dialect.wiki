@@ -74,6 +74,12 @@ export PATH=$LLVM_BUILD_DIR/bin:$PATH
 export PYTHONPATH=$LLVM_HOME/build/tools/mlir/python_packages/mlir_core:$PYTHONPATH
 ```
 
+Go to LLVM directory and install its Python dependencies:
+```sh
+cd /work/shared/common/llvm-project-hcl
+python3 -m pip install -r mlir/python/requirements.txt
+```
+
 Verify that LLVM is working:
 ```
 $ mlir-opt --version 
