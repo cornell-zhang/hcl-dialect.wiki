@@ -48,7 +48,7 @@ source /opt/rh/devtoolset-7/enable
 The default cmake is too old, we use a newer version to build our dialect. Add this line to your `~/.bashrc`:
 ```sh
 # CMake
-export PATH=/work/shared/common/cmake-3.23.0-rc1/bin/:$PATH
+export PATH=/work/shared/common/cmake-3.23.3/bin/:$PATH
 ```
 Verify that it works by `cmake --version`, you should see:
 ```
