@@ -106,8 +106,8 @@ Do not build the dialect in your home directory. The home directory has limited 
 
 In your shared directory:
 ```
-git clone https://github.com/cornell-zhang/hcl-dialect-prototype.git
-cd hcl-dialect-prototype
+git clone https://github.com/cornell-zhang/hcl-dialect.git
+cd hcl-dialect
 mkdir build && cd build
 cmake -G "Unix Makefiles" .. \
    -DMLIR_DIR=$LLVM_BUILD_DIR/lib/cmake/mlir \
@@ -122,7 +122,7 @@ Next, add following env vars to your `~/.bashrc`, or your activate.d if you pref
 
 ```sh
 # HeteroCL Dialect Python Binding
-export HCL_DIALECT_HOME=/work/shared/users/path/to/hcl-dialect-prototype # you need to edit this
+export HCL_DIALECT_HOME=/work/shared/users/path/to/hcl-dialect # you need to edit this
 export HCL_DIALECT_BUILD_DIR=$HCL_DIALECT_HOME/build/
 export PYTHONPATH=$HCL_DIALECT_BUILD_DIR/tools/hcl/python_packages/hcl_core:$PYTHONPATH
 
@@ -135,7 +135,7 @@ export LD_LIBRARY_PATH=$HCL_DIALECT_BUILD_DIR/lib:$LD_LIBRARY_PATH
 
 To see if the dialect works:
 ```
-cd /your/path/to/hcl-dialect-prototype/build
+cd /your/path/to/hcl-dialect/build
 cmake --build . --target check-hcl
 ```
 This command runs the unit tests with hcl dialect. If all passed, you should see a green "success" text prompt.
